@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Gotham Gear</title>
+  <meta name="description" content="Send Gotham Gear an enquiry about products, orders or wholesale.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="brand-bar"><a class="brand" href="index.html">Gotham Gear</a> <span class="tagline">Unofficial Batman fan merchandise</span></p>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="specifications.html">Specifications</a></li>
+        <li><a href="shipping.html">Shipping</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="verification-log.html">Verification log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Contact us</h1>
+    <p class="lead">Questions about a product, an order or wholesale? Send us an enquiry and we will reply within one working day.</p>
+    <p class="notice">This is a demonstration form. Nothing you enter is sent or stored.</p>
+
+    <section aria-labelledby="form-title">
+      <h2 id="form-title">Enquiry form</h2>
+      <p>Fields marked “required” must be completed.</p>
+      <form class="enquiry-form" aria-labelledby="form-title">
+        <p class="field">
+          <label for="name">Full name <span class="req">(required)</span></label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </p>
+
+        <p class="field">
+          <label for="email">Email address <span class="req">(required)</span></label>
+          <span class="hint" id="email-hint">For example, bruce@example.com</span>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-hint" required>
+        </p>
+
+        <p class="field">
+          <label for="phone">Phone number (optional)</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </p>
+
+        <p class="field">
+          <label for="product">Product</label>
+          <select id="product" name="product">
+            <option value="">General enquiry – no specific product</option>
+            <option value="GG-001">Cowl Replica Helmet</option>
+            <option value="GG-002">Utility Belt Replica</option>
+            <option value="GG-003">Foam Batarang Set</option>
+            <option value="GG-004">Gotham Night Hoodie</option>
+            <option value="GG-005">Bat-Signal Desk Lamp</option>
+            <option value="GG-006">1:24 Die-Cast Batmobile</option>
+            <option value="GG-007">Kids Cape &amp; Mask Set</option>
+            <option value="GG-008">Dark Knight Enamel Mug</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Type of enquiry <span class="req">(required)</span></legend>
+          <ul class="choices">
+            <li class="choice">
+              <input type="radio" id="type-product" name="type" value="product" required checked>
+              <label for="type-product">Product question</label>
+            </li>
+            <li class="choice">
+              <input type="radio" id="type-order" name="type" value="order">
+              <label for="type-order">Existing order</label>
+            </li>
+            <li class="choice">
+              <input type="radio" id="type-wholesale" name="type" value="wholesale">
+              <label for="type-wholesale">Wholesale or bulk order</label>
+            </li>
+          </ul>
+        </fieldset>
+
+        <p class="field">
+          <label for="message">Your message <span class="req">(required)</span></label>
+          <span class="hint" id="message-hint">Include an order number if you have one.</span>
+          <textarea id="message" name="message" rows="6" aria-describedby="message-hint" required></textarea>
+        </p>
+
+        <p class="choice field">
+          <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+          <label for="newsletter">Send me news about new arrivals</label>
+        </p>
+
+        <p>
+          <button class="button" type="submit">Send enquiry</button>
+        </p>
+      </form>
+    </section>
+
+    <section aria-labelledby="other-title">
+      <h2 id="other-title">Other ways to reach us</h2>
+      <p>Email <a href="mailto:hello@example.com">hello@example.com</a> or write to Gotham Gear, 1007 Mountain Drive, Gotham City.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="verification-log.html">Verification log</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="shipping.html">Shipping &amp; returns</a></li>
+      </ul>
+    </nav>
+    <p class="disclaimer">Demonstration storefront only – nothing on this site is actually for sale. Batman and related characters are trademarks of DC Comics. This is an unaffiliated fan project.</p>
+  </footer>
+</body>
+</html>

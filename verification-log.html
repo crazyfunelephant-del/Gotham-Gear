@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verification Log – Gotham Gear</title>
+  <meta name="description" content="How the Gotham Gear site was built and checked, with validator and accessibility evidence.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <p class="brand-bar"><a class="brand" href="index.html">Gotham Gear</a> <span class="tagline">Unofficial Batman fan merchandise</span></p>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="specifications.html">Specifications</a></li>
+        <li><a href="shipping.html">Shipping</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="verification-log.html" aria-current="page">Verification log</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>Verification log</h1>
+    <dl class="details">
+      <dt>Name</dt>
+      <dd>Emily Goodwin</dd>
+      <dt>Site</dt>
+      <dd><a href="https://egoodwnc.neocities.org/">https://egoodwnc.neocities.org/</a></dd>
+    </dl>
+
+    <section aria-labelledby="built-title">
+      <h2 id="built-title">How I built this</h2>
+      <p>I built the Batman website using VSCode and Claude Opus 5.5 using my GitHub Copilot subscription.</p>
+      <p>Here’s the instructions I gave AI in VSCode Chat in Agent mode:</p>
+      <ul>
+        <li>Create an eCommerce storefront to sell Batman merchandise with products, prices, specifications, a contact form. Nothing needs to actually sell anything.</li>
+        <li>Five or more pages sharing one stylesheet</li>
+        <li>A product grid built with Grid or Flexbox that reflows at phone width</li>
+        <li>At least one real data table with a <code>&lt;caption&gt;</code> and <code>&lt;th scope&gt;</code> on every header cell</li>
+        <li>A contact or enquiry form where every control has a bound <code>&lt;label&gt;</code> (markup only — it does not need to submit anywhere)</li>
+        <li>Usable at 375px wide without horizontal scrolling</li>
+        <li>Zero validator errors and no axe violations</li>
+        <li>Accessibility WCAG 2.2 AA</li>
+        <li>Do not use div for the web pages</li>
+        <li>Link to common verification-log.html on all pages</li>
+        <li>Change the uploaded verification-log.html to match site sytlesheet and formatting</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="found-title">
+      <h2 id="found-title">What the checks found</h2>
+      <table>
+        <caption>Problems I found when I checked this site, and what I did about them</caption>
+        <thead>
+          <tr>
+            <th scope="col">What was wrong</th>
+            <th scope="col">How I found it</th>
+            <th scope="col">What I changed, and why</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>All six pages passed WCAG 2.2 AA accessibility scans and no problems were found</td>
+            <td>I ran the W3C Validator and Axe Dev Tools</td>
+            <td>Nothing needed to be changed. Claude Opus 5.5 build the pages with no accessibility issues or warnings</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="evidence-title">
+      <h2 id="evidence-title">Evidence</h2>
+      <p>W3C Validator and the Axe Dev Tools was run on all six pages including this verification log.</p>
+      <ul class="evidence">
+        <li>
+          <figure>
+            <img src="images/evidence/nuvalidator-index.png" alt="Nu Html Checker results for index.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Nu Html Checker result for index.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/axevalidator-index.png" alt="Axe Dev Tools results for index.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Axe Dev Tools results for index.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/nuvalidator-shop.png" alt="Nu Html Checker results for shop.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Nu Html Checker results for shop.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/axevalidator-shop.png" alt="Axe Dev Tools results for shop.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Axe Dev Tool results for shop.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/nuvalidator-specifications.png" alt="Nu Html Checker results for specifications.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Nu Html Checker results for specifications.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/axevalidator-specifications.png" alt="Axe Dev Tools results for specifications.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Axe Dev Tool results for specifications.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/nuvalidator-shipping.png" alt="Nu Html Checker results for shipping.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Nu Html Checker results for shipping.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/axevalidator-shipping.png" alt="Axe Dev Tools results for shipping.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Axe Dev Tool results for shipping.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/nuvalidator-contact.png" alt="Nu Html Checker results for contact.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Nu Html Checker results for contact.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/axevalidator-contact.png" alt="Axe Dev Tools results for contact.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Axe Dev Tool results for contact.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/nuvalidator-verification-log.png" alt="Nu Html Checker results for verification-log.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Nu Html Checker results for verification-log.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/axevalidator-verification-log.png" alt="Axe Dev Tools results for verification-log.html: “Document checking completed. No errors or warnings to show.”" width="985" height="872" loading="lazy">
+            <figcaption>Axe Dev Tool results for verification-log.html</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/evidence/shop-375.png" alt="Shop page at 375 pixels wide: header, menu buttons wrapping onto two rows, and product cards stacked in a single column with no sideways scrolling." width="375" height="812" loading="lazy">
+            <figcaption>Shop page at 375px wide proving site usable at 375px wide without horizontal scrolling</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="verification-log.html">Verification log</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+        <li><a href="shipping.html">Shipping &amp; returns</a></li>
+      </ul>
+    </nav>
+    <p class="disclaimer">Demonstration storefront only – nothing on this site is actually for sale. Batman and related characters are trademarks of DC Comics. This is an unaffiliated fan project.</p>
+  </footer>
+</body>
+</html>

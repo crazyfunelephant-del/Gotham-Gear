@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#2a2e38"/>
+  <path d="M20 150 Q200 110 380 150 L380 180 Q200 140 20 180 Z" fill="#3b3326"/>
+  <g fill="#ffd43b" stroke="#8a6d10" stroke-width="3">
+    <rect x="30" y="140" width="38" height="52" rx="6"/>
+    <rect x="78" y="134" width="38" height="52" rx="6"/>
+    <rect x="126" y="130" width="38" height="52" rx="6"/>
+    <rect x="236" y="130" width="38" height="52" rx="6"/>
+    <rect x="284" y="134" width="38" height="52" rx="6"/>
+    <rect x="332" y="140" width="38" height="52" rx="6"/>
+  </g>
+  <g stroke="#8a6d10" stroke-width="3">
+    <line x1="30" y1="156" x2="68" y2="156"/>
+    <line x1="78" y1="150" x2="116" y2="150"/>
+    <line x1="126" y1="146" x2="164" y2="146"/>
+    <line x1="236" y1="146" x2="274" y2="146"/>
+    <line x1="284" y1="150" x2="322" y2="150"/>
+    <line x1="332" y1="156" x2="370" y2="156"/>
+  </g>
+  <ellipse cx="200" cy="148" rx="36" ry="30" fill="#ffd43b" stroke="#8a6d10" stroke-width="4"/>
+  <path d="M176 150 Q186 136 192 146 L200 134 L208 146 Q214 136 224 150 Q212 146 200 160 Q188 146 176 150 Z" fill="#0b0c0f"/>
+  <ellipse cx="200" cy="250" rx="160" ry="10" fill="#16181e"/>
+</svg>
